@@ -12,7 +12,7 @@
 #przejrzec sobie na czym polega ten git hub - on jakos przez terminala to ogarnia
 
 #galaz master - pozwala na rozwoj nowych fragmentow kodu
-#przelaczanie sie miedzy galeziami w pycharmie - latwe
+#przelaczanie sie miedzy galeziami w pycharmie - latwe g
 
 import pygame
 import random
@@ -21,7 +21,7 @@ import sys
 # --- KONFIGURACJA GRY ---
 WIDTH, HEIGHT = 800, 600
 FPS = 60
-
+j
 # Kolory (RGB)
 BLACK = (0, 0, 0)
 YELLOW = (255, 255, 0)
