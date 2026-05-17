@@ -168,7 +168,7 @@ def main():
         # Czekaj, aby utrzymać 60 FPS
         clock.tick(FPS)
 
-    pygame.quit()
+    pygame.quit()h
     sys.exit()
 
 
